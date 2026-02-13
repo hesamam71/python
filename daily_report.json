@@ -1,0 +1,21 @@
+{
+    "scan_id": 101,
+    "status": "completed",
+    "server_checked": [
+        {
+            "name": "web-01",
+            "ip": "10.0.0.1",
+            "healthy": true
+        },
+        {
+            "name": "db-01",
+            "ip": "10.0.0.5",
+            "healthy": false
+        },
+        {
+            "name": "app-01",
+            "ip": "10.0.0.6",
+            "healthy": true
+        }
+    ]
+}

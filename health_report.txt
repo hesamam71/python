@@ -1,0 +1,5 @@
+Report generated: 2026-02-13 13:10:08.364310
+------------------------------
+web-01 (http://google.com): Online
+db-01 (192.168.7.39): Offline
+api-01 (http://yahoo.com): ERROR (429)
